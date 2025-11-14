@@ -29,7 +29,7 @@
                                 ({{ translate('messages.Default') }})<span class="form-label-secondary"
                                     data-toggle="tooltip" data-placement="right"
                                     data-original-title="{{ translate('This title appears in browser tabs, search results, and link previews.Use a short, clear, and keyword-focused title (recommended: 50–60 characters)') }}">
-                                    <img src="{{ asset('public/assets/admin/img/info-circle.svg') }}" alt="">
+                                    <img src="{{ asset('assets/admin/img/info-circle.svg') }}" alt="">
                                 </span>
                             </label>
                             <input type="text" name="meta_title[]" id="default_title" maxlength="60" class="form-control"
@@ -42,7 +42,7 @@
                                 ({{ translate('messages.default') }})<span class="form-label-secondary"
                                     data-toggle="tooltip" data-placement="right"
                                     data-original-title="{{ translate('A brief summary that appears under your page title in search results.Keep it compelling and relevant (recommended: 120–160 characters)') }}">
-                                    <img src="{{ asset('public/assets/admin/img/info-circle.svg') }}" alt="">
+                                    <img src="{{ asset('assets/admin/img/info-circle.svg') }}" alt="">
                                 </span></label>
                             <textarea type="text" name="meta_description[]" maxlength="160" placeholder="{{ translate('Meta_Description') }}"
                                 class="form-control min-h-90px ckeditor">{{ isset($landingData['meta_description']) ? $landingData['meta_description']->getRawOriginal('value') : '' }}</textarea>
@@ -73,7 +73,7 @@
                                     ({{ strtoupper($lang) }})
                                     <span class="form-label-secondary" data-toggle="tooltip" data-placement="right"
                                         data-original-title="{{ translate('This title appears in browser tabs, search results, and link previews.Use a short, clear, and keyword-focused title (recommended: 50–60 characters)') }}">
-                                        <img src="{{ asset('public/assets/admin/img/info-circle.svg') }}" alt="">
+                                        <img src="{{ asset('assets/admin/img/info-circle.svg') }}" alt="">
                                     </span>
                                 </label>
                                 <input type="text" name="meta_title[]" maxlength="60" id="{{ $lang }}_title"
@@ -87,7 +87,7 @@
                                     ({{ strtoupper($lang) }})<span class="form-label-secondary" data-toggle="tooltip"
                                         data-placement="right"
                                         data-original-title="{{ translate('A brief summary that appears under your page title in search results.Keep it compelling and relevant (recommended: 120–160 characters)') }}">
-                                        <img src="{{ asset('public/assets/admin/img/info-circle.svg') }}" alt="">
+                                        <img src="{{ asset('assets/admin/img/info-circle.svg') }}" alt="">
                                     </span></label>
                                 <textarea type="text" name="meta_description[]" maxlength="160" placeholder="{{ translate('Meta_Description') }}"
                                     class="form-control min-h-90px ckeditor">{{ $meta_description[$lang]['value'] ?? '' }}</textarea>
@@ -108,14 +108,14 @@
                                 <span class="form-label-secondary"
                                     data-toggle="tooltip" data-placement="right"
                                     data-original-title="{{ translate('This image is used as a preview thumbnail when the page link is shared on social media or messaging platforms.') }}">
-                                    <img src="{{ asset('public/assets/admin/img/info-circle.svg') }}" alt="">
+                                    <img src="{{ asset('assets/admin/img/info-circle.svg') }}" alt="">
                                 </span></label>
                             </label>
                         </div>
                         <div class="d-flex justify-content-center">
                             <label class="text-center position-relative">
                                 <img class="img--110 min-height-170px min-width-170px onerror-image image--border"
-                                    id="viewer" data-onerror-image="{{ asset('public/assets/admin/img/upload.png') }}"
+                                    id="viewer" data-onerror-image="{{ asset('assets/admin/img/upload.png') }}"
                                     src="{{ \App\CentralLogics\Helpers::get_full_url('landing/meta_image', $landingData['meta_image']?->value ?? '', $landingData['meta_image']?->storage[0]?->value ?? 'public', 'upload_image') }}"
                                     alt="logo image" />
                                 <div class="icon-file-group">

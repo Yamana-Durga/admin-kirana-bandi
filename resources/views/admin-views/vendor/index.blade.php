@@ -10,7 +10,7 @@
         <div class="page-header">
             <h1 class="page-header-title">
                 <span class="page-header-icon">
-                    <img src="{{asset('public/assets/admin/img/store.png')}}" class="w--26" alt="">
+                    <img src="{{asset('assets/admin/img/store.png')}}" class="w--26" alt="">
                 </span>
                 <span>
                     {{translate('messages.add_new_store')}}
@@ -124,8 +124,8 @@
                                         </label>
                                         <label class="text-center position-relative">
                                             <img class="img--110 min-height-170px min-width-170px onerror-image image--border" id="viewer"
-                                            data-onerror-image="{{ asset('public/assets/admin/img/upload.png') }}"
-                                                src="{{ asset('public/assets/admin/img/upload-img.png') }}"
+                                            data-onerror-image="{{ asset('assets/admin/img/upload.png') }}"
+                                                src="{{ asset('assets/admin/img/upload-img.png') }}"
                                                 alt="logo image" />
                                             <div class="icon-file-group">
                                                 <div class="icon-file">
@@ -147,8 +147,8 @@
                                         </label>
                                         <label class="text-center position-relative">
                                             <img class="img--vertical min-height-170px min-width-170px onerror-image image--border" id="coverImageViewer"
-                                            data-onerror-image="{{ asset('public/assets/admin/img/upload-img.png') }}"
-                                                src="{{ asset('public/assets/admin/img/upload-img.png') }}"
+                                            data-onerror-image="{{ asset('assets/admin/img/upload-img.png') }}"
+                                                src="{{ asset('assets/admin/img/upload-img.png') }}"
                                                 alt="Fav icon" />
                                             <div class="icon-file-group">
                                                 <div class="icon-file">
@@ -168,7 +168,7 @@
                     <div class="card">
                         <div class="card-header">
                             <h4 class="card-title m-0 d-flex align-items-center">
-                                <img class="mr-2 align-self-start w--20" src="{{asset('public/assets/admin/img/resturant.png')}}" alt="instructions">
+                                <img class="mr-2 align-self-start w--20" src="{{asset('assets/admin/img/resturant.png')}}" alt="instructions">
                                 <span>{{translate('store_information')}}</span>
                             </h4>
                         </div>
@@ -220,7 +220,7 @@
                                     <div class="form-group error-wrapper">
                                         <label class="input-label" for="choice_zones">{{translate('messages.zone')}}<span
                                                 class="form-label-secondary" data-toggle="tooltip" data-placement="right"
-        data-original-title="{{translate('messages.select_zone_for_map')}}"><img src="{{asset('/public/assets/admin/img/info-circle.svg')}}" alt="{{translate('messages.select_zone_for_map')}}"></span></label>
+        data-original-title="{{translate('messages.select_zone_for_map')}}"><img src="{{asset('/assets/admin/img/info-circle.svg')}}" alt="{{translate('messages.select_zone_for_map')}}"></span></label>
                                         <select name="zone_id" id="choice_zones" required
                                                 class="form-control js-select2-custom"  data-placeholder="{{translate('messages.select_zone')}}">
                                                 <option value="" selected disabled>{{translate('messages.select_zone')}}</option>
@@ -240,7 +240,7 @@
                                             <span
                                                 class="form-label-secondary" data-toggle="tooltip" data-placement="right"
                                             data-original-title="{{translate('messages.store_lat_lng_warning')}}">
-                                            <img src="{{asset('/public/assets/admin/img/info-circle.svg')}}" alt="{{translate('messages.store_lat_lng_warning')}}"></span>
+                                            <img src="{{asset('/assets/admin/img/info-circle.svg')}}" alt="{{translate('messages.store_lat_lng_warning')}}"></span>
                                         </label>
                                         <input type="text" id="latitude"
                                                 name="latitude" class="form-control"
@@ -251,7 +251,7 @@
                                         <label class="input-label" for="longitude">{{translate('messages.longitude')}}
                                             <span
                                                 class="form-label-secondary" data-toggle="tooltip" data-placement="right"
-                                                data-original-title="{{translate('messages.store_lat_lng_warning')}}"><img src="{{asset('/public/assets/admin/img/info-circle.svg')}}" alt="{{translate('messages.store_lat_lng_warning')}}">
+                                                data-original-title="{{translate('messages.store_lat_lng_warning')}}"><img src="{{asset('/assets/admin/img/info-circle.svg')}}" alt="{{translate('messages.store_lat_lng_warning')}}">
                                             </span>
                                         </label>
                                         <input type="text"
@@ -328,7 +328,7 @@
                                 <div class="col-md-4 col-12">
                                     <div class="form-group error-wrapper mb-0">
                                         <label class="input-label" for="signupSrPassword">{{translate('messages.password')}}<span class="form-label-secondary" data-toggle="tooltip" data-placement="right"
-                                         data-original-title="{{ translate('messages.Must_contain_at_least_one_number_and_one_uppercase_and_lowercase_letter_and_symbol,_and_at_least_8_or_more_characters') }}"><img src="{{ asset('/public/assets/admin/img/info-circle.svg') }}" alt="{{ translate('messages.Must_contain_at_least_one_number_and_one_uppercase_and_lowercase_letter_and_symbol,_and_at_least_8_or_more_characters') }}"></span></label>
+                                         data-original-title="{{ translate('messages.Must_contain_at_least_one_number_and_one_uppercase_and_lowercase_letter_and_symbol,_and_at_least_8_or_more_characters') }}"><img src="{{ asset('/assets/admin/img/info-circle.svg') }}" alt="{{ translate('messages.Must_contain_at_least_one_number_and_one_uppercase_and_lowercase_letter_and_symbol,_and_at_least_8_or_more_characters') }}"></span></label>
 
                                         <div class="input-group input-group-merge">
                                             <input type="password" class="js-toggle-password form-control" name="password" id="signupSrPassword" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" title="{{ translate('messages.Must_contain_at_least_one_number_and_one_uppercase_and_lowercase_letter_and_symbol,_and_at_least_8_or_more_characters') }}"
@@ -412,9 +412,9 @@
                                         </div>
                                         <div class="form-group error-wrapper">
                                             <div id="file-assets"
-                                                 data-picture-icon="{{ asset('public/assets/admin/img/picture.svg') }}"
-                                                 data-document-icon="{{ asset('public/assets/admin/img/document.svg') }}"
-                                                 data-blank-thumbnail="{{ asset('public/assets/admin/img/picture.svg') }}">
+                                                 data-picture-icon="{{ asset('assets/admin/img/picture.svg') }}"
+                                                 data-document-icon="{{ asset('assets/admin/img/document.svg') }}"
+                                                 data-blank-thumbnail="{{ asset('assets/admin/img/picture.svg') }}">
                                             </div>
                                             <!-- Upload box -->
                                             <div class="d-flex justify-content-center mb-2" id="pdf-container">
@@ -422,7 +422,7 @@
                                                     <input type="file" name="tin_certificate_image" class="document_input" accept=".doc, .pdf, .jpg, .png, .jpeg" data-max-size="2mb" >
                                                     <div class="textbox">
                                                         <img width="40" height="40" class="svg"
-                                                             src="{{ asset('public/assets/admin/img/doc-uploaded.png') }}"
+                                                             src="{{ asset('assets/admin/img/doc-uploaded.png') }}"
                                                              alt="">
                                                         <p class="fs-12 mb-0">{{ translate('messages.Select_a_file_or') }} <span class="font-semibold">{{ translate('messages.Drag & Drop') }}</span>
                                                             {{ translate('messages.here') }}</p>
@@ -450,11 +450,11 @@
 
 @push('script_2')
 
-    <script src="{{ asset('public/assets/admin/js/file-preview/pdf.min.js') }}"></script>
-    <script src="{{ asset('public/assets/admin/js/file-preview/pdf-worker.min.js') }}"></script>
-    <script src="{{ asset('public/assets/admin/js/file-preview/add-multiple-document-upload.js') }}"></script>
+    <script src="{{ asset('assets/admin/js/file-preview/pdf.min.js') }}"></script>
+    <script src="{{ asset('assets/admin/js/file-preview/pdf-worker.min.js') }}"></script>
+    <script src="{{ asset('assets/admin/js/file-preview/add-multiple-document-upload.js') }}"></script>
 
-    <script src="{{asset('public/assets/admin/js/spartan-multi-image-picker.js')}}"></script>
+    <script src="{{asset('assets/admin/js/spartan-multi-image-picker.js')}}"></script>
     <script src="https://polyfill.io/v3/polyfill.min.js?features=default"></script>
     <script src="https://maps.googleapis.com/maps/api/js?key={{\App\Models\BusinessSetting::where('key', 'map_api_key')->first()->value}}&libraries=places&callback=initMap&v=3.45.8"></script>
 
@@ -501,7 +501,7 @@
             groupClassName: 'col-lg-2 col-md-4 col-sm-4 col-6',
             maxFileSize: '',
             placeholderImage: {
-                image: '{{asset('public/assets/admin/img/400x400/img2.jpg')}}',
+                image: '{{asset('assets/admin/img/400x400/img2.jpg')}}',
                 width: '100%'
             },
             dropFileLabel: "Drop Here",
@@ -680,9 +680,9 @@
         })
 
         $('#reset_btn').click(function(){
-            $('#viewer').attr('src', "{{ asset('public/assets/admin/img/upload.png') }}");
+            $('#viewer').attr('src', "{{ asset('assets/admin/img/upload.png') }}");
             $('#customFileEg1').val(null);
-            $('#coverImageViewer').attr('src', "{{ asset('public/assets/admin/img/upload-img.png') }}");
+            $('#coverImageViewer').attr('src', "{{ asset('assets/admin/img/upload-img.png') }}");
             $('#coverImageUpload').val(null);
             $('#choice_zones').val(null).trigger('change');
             $('#module_id').val(null).trigger('change');
